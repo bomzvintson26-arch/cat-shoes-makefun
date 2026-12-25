@@ -1,30 +1,13 @@
-# cat-shoes-makefun
+# The Funniest One-Line Excuse for Being Late Because Your Cat Sat on Your Shoes
 
-🐱👟 Sepatu kucing lucu untuk bersenang-senang: ide desain, pola mini, dan prototipe yang aman serta nyaman untuk kucing.
+[![make.fun · u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb)
+[![rank](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb/bomzvintson26-arch/cat-shoes-makefun/rank.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb)
+[![reward](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb/bomzvintson26-arch/cat-shoes-makefun/reward.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb)
 
-## Tentang
+[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb)
 
-Repo **makefun** ini mengumpulkan konsep cat shoes — dari boot hujan mini sampai sneaker foto — dengan catatan bahan, ukuran paw, dan cara membuat tanpa menyakiti hewan.
+> Sorry, I'm late: at 8:03 my cat claimed both shoes, purred through my apology, and only moved when I offered the tuna I was saving for lunch.
 
-## Website
+Run: `node main.ts` (no dependencies)
 
-- Website: https://github.com/bomzvintson26-arch/cat-shoes-makefun
-- Topik: `makefun` · `bounty` · `makefun-bounty`
-
-## Bounty 🏆
-
-Bounty komunitas makefun (tanpa hadiah uang yang dijanjikan di repo ini — pengakuan di README untuk kontribusi terpilih):
-
-1. Desain sepatu kucing paling lucu (sketsa / SVG / foto prototipe).
-2. Pola jahit ukuran paw S/M/L yang bisa dicetak.
-3. Video / GIF kucing berjalan nyaman memakai prototipe.
-
-Cara ikut: buka Issue berjudul `[bounty] ...`, lalu kirim Pull Request. Kontribusi harus aman untuk hewan dan bebas hak cipta pihak lain.
-
-## Ide awal
-
-- [ ] Tabel ukuran paw
-- [ ] Pola dasar 4 sepatu
-- [ ] Galeri desain komunitas
-
-Lisensi kontribusi: MIT kecuali dinyatakan lain.
+Entered in make.fun: https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb
